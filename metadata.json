@@ -1,31 +1,16 @@
 {
     "notes": {
         "2": {
-            "heading": "2026-08-18",
+            "heading": "Новая заметка",
             "tags": "",
-            "folder_id": 4,
-            "folder": "08",
+            "folder_id": null,
+            "folder": "",
             "workspace": "Poznote",
             "type": "markdown",
-            "attachments": null,
+            "attachments": "[{\"id\":\"6a860582491df\",\"filename\":\"6a86058248e69_1787168130.png\",\"original_filename\":\"Screenshot_20260819_215625.png\",\"file_size\":31178,\"file_type\":\"image\\\/png\",\"uploaded_at\":\"2026-08-19 19:35:30\"}]",
             "favorite": 0,
-            "created": "2026-08-18 16:47:13",
-            "updated": "2026-08-19 16:57:58",
-            "icon": null,
-            "icon_color": null,
-            "color": null
-        },
-        "3": {
-            "heading": "2026-08-18 (1)",
-            "tags": "",
-            "folder_id": 4,
-            "folder": "08",
-            "workspace": "Poznote",
-            "type": "note",
-            "attachments": null,
-            "favorite": 0,
-            "created": "2026-08-19 16:57:57",
-            "updated": "2026-08-19 16:57:57",
+            "created": "2026-08-19 19:33:51",
+            "updated": "2026-08-19 19:34:46",
             "icon": null,
             "icon_color": null,
             "color": null
@@ -39,8 +24,8 @@
             "type": "note",
             "attachments": null,
             "favorite": 0,
-            "created": "2026-08-18 15:24:13",
-            "updated": "2026-08-18 15:24:13",
+            "created": "2026-08-19 18:51:38",
+            "updated": "2026-08-19 19:22:48",
             "icon": null,
             "icon_color": null,
             "color": null
@@ -52,33 +37,6 @@
             "name": "Getting Started",
             "workspace": "Poznote",
             "parent_id": null,
-            "icon": null,
-            "icon_color": null,
-            "display_order": 0
-        },
-        {
-            "id": 2,
-            "name": "Дневник",
-            "workspace": "Poznote",
-            "parent_id": null,
-            "icon": null,
-            "icon_color": null,
-            "display_order": 0
-        },
-        {
-            "id": 3,
-            "name": "2026",
-            "workspace": "Poznote",
-            "parent_id": 2,
-            "icon": null,
-            "icon_color": null,
-            "display_order": 0
-        },
-        {
-            "id": 4,
-            "name": "08",
-            "workspace": "Poznote",
-            "parent_id": 3,
             "icon": null,
             "icon_color": null,
             "display_order": 0
