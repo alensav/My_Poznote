@@ -1,7 +1,37 @@
 {
     "notes": {
+        "5": {
+            "heading": "Alexandrie",
+            "tags": "",
+            "folder_id": null,
+            "folder": "",
+            "workspace": "Poznote",
+            "type": "markdown",
+            "attachments": "[{\"id\":\"6a8c1a2ad9552\",\"filename\":\"6a8c1a2ad8e2a_1787566634.docx\",\"original_filename\":\"Alexandrie - \\u0418\\u041d\\u0421\\u0422\\u0420\\u0423\\u041a\\u0426\\u0418\\u042f.docx\",\"file_size\":17307,\"file_type\":\"application\\\/vnd.openxmlformats-officedocument.wordprocessingml.document\",\"uploaded_at\":\"2026-08-24 10:17:14\"}]",
+            "favorite": 0,
+            "created": "2026-08-24 10:14:44",
+            "updated": "2026-08-24 10:16:03",
+            "icon": null,
+            "icon_color": null,
+            "color": null
+        },
+        "4": {
+            "heading": "2026-08-20",
+            "tags": "",
+            "folder_id": 4,
+            "folder": "08",
+            "workspace": "Poznote",
+            "type": "note",
+            "attachments": null,
+            "favorite": 0,
+            "created": "2026-08-20 12:00:00",
+            "updated": "2026-08-20 12:09:21",
+            "icon": null,
+            "icon_color": null,
+            "color": null
+        },
         "2": {
-            "heading": "Новая заметка",
+            "heading": "TEST",
             "tags": "",
             "folder_id": null,
             "folder": "",
@@ -10,7 +40,22 @@
             "attachments": "[{\"id\":\"6a860582491df\",\"filename\":\"6a86058248e69_1787168130.png\",\"original_filename\":\"Screenshot_20260819_215625.png\",\"file_size\":31178,\"file_type\":\"image\\\/png\",\"uploaded_at\":\"2026-08-19 19:35:30\"}]",
             "favorite": 0,
             "created": "2026-08-19 19:33:51",
-            "updated": "2026-08-19 19:34:46",
+            "updated": "2026-08-20 07:33:19",
+            "icon": null,
+            "icon_color": null,
+            "color": null
+        },
+        "3": {
+            "heading": "TEST",
+            "tags": "",
+            "folder_id": null,
+            "folder": "",
+            "workspace": "Poznote",
+            "type": "linked",
+            "attachments": null,
+            "favorite": 0,
+            "created": "2026-08-20 07:32:37",
+            "updated": "2026-08-20 07:33:11",
             "icon": null,
             "icon_color": null,
             "color": null
@@ -37,6 +82,33 @@
             "name": "Getting Started",
             "workspace": "Poznote",
             "parent_id": null,
+            "icon": null,
+            "icon_color": null,
+            "display_order": 0
+        },
+        {
+            "id": 2,
+            "name": "Дневник",
+            "workspace": "Poznote",
+            "parent_id": null,
+            "icon": null,
+            "icon_color": null,
+            "display_order": 0
+        },
+        {
+            "id": 3,
+            "name": "2026",
+            "workspace": "Poznote",
+            "parent_id": 2,
+            "icon": null,
+            "icon_color": null,
+            "display_order": 0
+        },
+        {
+            "id": 4,
+            "name": "08",
+            "workspace": "Poznote",
+            "parent_id": 3,
             "icon": null,
             "icon_color": null,
             "display_order": 0
